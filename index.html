@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>우리 동네 카페 | 커피 메뉴</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+      color: #39251d;
+      background: #efe2d2;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: clamp(0.75rem, 5vw, 4rem); }
+
+    main {
+      max-width: 45rem;
+      margin: 0 auto;
+      overflow: hidden;
+      border: 1px solid #d9c3ae;
+      border-radius: 1.5rem;
+      background: #fff8ef;
+      box-shadow: 0 1rem 3rem #44281c20;
+    }
+
+    header {
+      padding: clamp(2.5rem, 8vw, 5rem) 1rem;
+      text-align: center;
+      color: #fff5e6;
+      background: radial-gradient(ellipse at top, #754831, #43291f 80%);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Batang", "AppleMyungjo", serif;
+      font-size: clamp(1.85rem, 7vw, 3.5rem);
+      letter-spacing: -0.055em;
+    }
+
+    section { padding: clamp(1rem, 5vw, 3rem); }
+
+    h2 {
+      margin: 0 0 0.6rem;
+      color: #70432f;
+      font-size: 1rem;
+    }
+
+    ul { margin: 0; padding: 0; list-style: none; }
+
+    li {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: baseline;
+      gap: 0.3rem 0.75rem;
+      padding: 1rem 0;
+      border-top: 1px solid #dfcbb7;
+    }
+
+    h3, p { margin: 0; }
+    h3 { font-size: clamp(1rem, 3vw, 1.2rem); }
+
+    .price {
+      color: #70432f;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .description {
+      grid-column: 1 / -1;
+      color: #665043;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>우리 동네 카페</h1>
+    </header>
+
+    <section aria-labelledby="coffee-menu">
+      <h2 id="coffee-menu">커피 메뉴</h2>
+      <ul>
+        <li>
+          <h3>에스프레소</h3>
+          <p class="price">3,500원</p>
+          <p class="description">한 잔에 담은 진한 커피의 향과 풍미</p>
+        </li>
+        <li>
+          <h3>아메리카노</h3>
+          <p class="price">4,000원</p>
+          <p class="description">에스프레소에 물을 더한 깔끔한 커피</p>
+        </li>
+        <li>
+          <h3>카페라테</h3>
+          <p class="price">4,800원</p>
+          <p class="description">에스프레소와 우유가 어우러진 부드러운 커피</p>
+        </li>
+        <li>
+          <h3>바닐라 라테</h3>
+          <p class="price">5,300원</p>
+          <p class="description">라테에 달콤한 바닐라 향을 더한 커피</p>
+        </li>
+        <li>
+          <h3>카페모카</h3>
+          <p class="price">5,500원</p>
+          <p class="description">에스프레소와 우유에 초콜릿을 더한 커피</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
