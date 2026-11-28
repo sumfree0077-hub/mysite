@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>종로 탐험가 | 자기소개</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+      color: #15364b;
+      background: #f1faff;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.6; }
+    h1, h2, h3, p, dl, dd { margin: 0; }
+
+    .profile-header {
+      padding: clamp(3rem, 12vw, 7rem) 1rem;
+      text-align: center;
+      background: radial-gradient(ellipse at top right, #f8fdff, transparent 60%),
+                  linear-gradient(145deg, #ccefff, #a6dcfa);
+      border-bottom: 1px solid #acd9ef;
+    }
+
+    h1 {
+      font-size: clamp(2.25rem, 8vw, 4.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.06em;
+    }
+
+    main {
+      width: min(100% - 2rem, 52rem);
+      margin: 0 auto;
+      padding: clamp(1.5rem, 5vw, 3.5rem) 0;
+    }
+
+    h2 { margin-bottom: 0.9rem; font-size: 1.35rem; }
+
+    .hobbies {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+      gap: 0.85rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .hobby {
+      padding: 1.25rem;
+      border: 1px solid #c9e5f3;
+      border-radius: 1rem;
+      background: #fff;
+      box-shadow: 0 0.35rem 1.15rem #22628b12;
+    }
+
+    .hobby-icon {
+      display: grid;
+      place-items: center;
+      width: 2.8rem;
+      height: 2.8rem;
+      margin-bottom: 0.7rem;
+      border-radius: 0.85rem;
+      background: #e4f5ff;
+      font-size: 1.45rem;
+    }
+
+    h3 { font-size: 1.1rem; }
+
+    .details {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+      gap: 0.85rem;
+      margin-top: 1.65rem;
+    }
+
+    .details > div {
+      padding: 1rem 1.25rem;
+      border: 1px solid #bde2f5;
+      border-radius: 1rem;
+      background: #e5f5ff;
+    }
+
+    dt { color: #285a77; font-size: 0.9rem; }
+    dd { margin-top: 0.25rem; font-size: 1.1rem; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header class="profile-header">
+    <h1>종로 탐험가</h1>
+  </header>
+  <main>
+    <section aria-labelledby="hobbies-title">
+      <h2 id="hobbies-title">취미</h2>
+      <ul class="hobbies">
+        <li class="hobby">
+          <span class="hobby-icon" aria-hidden="true">⛰️</span>
+          <h3>등산</h3>
+        </li>
+        <li class="hobby">
+          <span class="hobby-icon" aria-hidden="true">📷</span>
+          <h3>사진</h3>
+        </li>
+        <li class="hobby">
+          <span class="hobby-icon" aria-hidden="true">☕</span>
+          <h3>커피 내리기</h3>
+        </li>
+      </ul>
+    </section>
+
+    <dl class="details">
+      <div>
+        <dt>좋아하는 음식</dt>
+        <dd>김치찌개</dd>
+      </div>
+      <div>
+        <dt>목표</dt>
+        <dd>업무 자동화 프로그램 직접 만들기</dd>
+      </div>
+    </dl>
+  </main>
+</body>
+</html>
