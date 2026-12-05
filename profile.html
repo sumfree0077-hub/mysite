@@ -24,17 +24,25 @@
     h1, h2, h3, p, dl, dd { margin: 0; }
 
     .profile-header {
-      padding: clamp(3rem, 12vw, 7rem) 1rem;
+      --title-size: clamp(2.25rem, 8vw, 4.5rem);
+      --title-line-height: calc(var(--title-size) * 1.15);
+      --header-border: 1px;
+      --original-padding: clamp(3rem, 12vw, 7rem);
+      --original-height: calc(var(--original-padding) * 2 + var(--title-line-height) + var(--header-border));
+      display: grid;
+      place-items: center;
+      min-height: calc(var(--original-height) * 5 / 6);
+      padding-inline: 1rem;
       text-align: center;
       background: #e8d9fa;
-      border-bottom: 1px solid #d9c6ee;
+      border-bottom: var(--header-border) solid #d9c6ee;
     }
 
     .profile-header h1 {
       font-family: "BithumbGothicOriginal", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
       font-weight: 700;
-      font-size: clamp(2.25rem, 8vw, 4.5rem);
-      line-height: 1.15;
+      font-size: var(--title-size);
+      line-height: var(--title-line-height);
       letter-spacing: -0.06em;
     }
 
