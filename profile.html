@@ -54,14 +54,6 @@
       box-shadow: 0 0.35rem 1.15rem #22628b12;
     }
 
-    .hobby--hiking {
-      display: flex;
-      align-items: flex-end;
-      color: #fff;
-      background: linear-gradient(transparent 35%, #17243ae6),
-                  #344a61 url("mount-fuji.png") center / cover no-repeat;
-    }
-
     .hobby-photo {
       display: block;
       width: 100%;
@@ -69,11 +61,8 @@
       object-fit: cover;
     }
 
-    .hobby--hiking::before {
-      content: "";
-      display: block;
-      width: 0;
-      padding-top: calc(75% + 3.25rem);
+    .hobby-photo--fuji {
+      background: #344a61 url("mount-fuji.png") center / cover no-repeat;
     }
 
     h3 { padding: 0.75rem 1rem; font-size: 1.1rem; }
@@ -104,7 +93,8 @@
     <section aria-labelledby="hobbies-title">
       <h2 id="hobbies-title">취미</h2>
       <ul class="hobbies">
-        <li class="hobby hobby--hiking">
+        <li class="hobby">
+          <div class="hobby-photo hobby-photo--fuji" role="img" aria-label="눈 덮인 후지산"></div>
           <h3>등산</h3>
         </li>
         <li class="hobby">
