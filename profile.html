@@ -9,7 +9,7 @@
       color-scheme: light;
       font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
       color: #15364b;
-      background: #f1faff;
+      background: #ffe5ef;
     }
 
     * { box-sizing: border-box; }
@@ -19,9 +19,8 @@
     .profile-header {
       padding: clamp(3rem, 12vw, 7rem) 1rem;
       text-align: center;
-      background: radial-gradient(ellipse at top right, #f8fdff, transparent 60%),
-                  linear-gradient(145deg, #ccefff, #a6dcfa);
-      border-bottom: 1px solid #acd9ef;
+      background: #e8d9fa;
+      border-bottom: 1px solid #d9c6ee;
     }
 
     h1 {
@@ -48,25 +47,36 @@
     }
 
     .hobby {
-      padding: 1.25rem;
-      border: 1px solid #c9e5f3;
+      overflow: hidden;
+      border: 1px solid #efcedd;
       border-radius: 1rem;
       background: #fff;
       box-shadow: 0 0.35rem 1.15rem #22628b12;
     }
 
-    .hobby-icon {
-      display: grid;
-      place-items: center;
-      width: 2.8rem;
-      height: 2.8rem;
-      margin-bottom: 0.7rem;
-      border-radius: 0.85rem;
-      background: #e4f5ff;
-      font-size: 1.45rem;
+    .hobby--hiking {
+      display: flex;
+      align-items: flex-end;
+      color: #fff;
+      background: linear-gradient(transparent 35%, #17243ae6),
+                  #344a61 url("mount-fuji.png") center / cover no-repeat;
     }
 
-    h3 { font-size: 1.1rem; }
+    .hobby-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .hobby--hiking::before {
+      content: "";
+      display: block;
+      width: 0;
+      padding-top: calc(75% + 3.25rem);
+    }
+
+    h3 { padding: 0.75rem 1rem; font-size: 1.1rem; }
 
     .details {
       display: grid;
@@ -94,16 +104,15 @@
     <section aria-labelledby="hobbies-title">
       <h2 id="hobbies-title">취미</h2>
       <ul class="hobbies">
-        <li class="hobby">
-          <span class="hobby-icon" aria-hidden="true">⛰️</span>
+        <li class="hobby hobby--hiking">
           <h3>등산</h3>
         </li>
         <li class="hobby">
-          <span class="hobby-icon" aria-hidden="true">📷</span>
+          <img class="hobby-photo" src="profile-portrait.png" alt="부드러운 자연광으로 촬영한 인물 프로필">
           <h3>사진</h3>
         </li>
         <li class="hobby">
-          <span class="hobby-icon" aria-hidden="true">☕</span>
+          <img class="hobby-photo" src="espresso-machine.png" alt="에스프레소 머신에서 잔으로 커피가 내려오는 모습">
           <h3>커피 내리기</h3>
         </li>
       </ul>
